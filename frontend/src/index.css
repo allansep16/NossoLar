@@ -1,0 +1,78 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background: #f7f5f0; color: #2d2a24; }
+
+/* Header site público */
+.header-site, .header-admin {
+  background: #2f6b4f; color: white; padding: 16px 30px;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+}
+.header-site .logo, .header-admin .logo { color: white; text-decoration: none; font-weight: bold; font-size: 20px; }
+.header-site nav, .header-admin nav { display: flex; gap: 18px; align-items: center; }
+.header-site nav a, .header-admin nav a { color: white; text-decoration: none; font-size: 14px; }
+.header-site nav a:hover, .header-admin nav a:hover { text-decoration: underline; }
+.link-admin { opacity: 0.75; font-size: 12px !important; border: 1px solid rgba(255,255,255,0.5); padding: 4px 8px; border-radius: 4px; }
+.btn-sair { background: rgba(255,255,255,0.15); color: white; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; }
+
+main { max-width: 1000px; margin: 0 auto; padding: 30px 16px; }
+
+/* Home */
+.hero { text-align: center; padding: 40px 20px; }
+.hero h1 { font-size: 28px; color: #2f6b4f; margin-bottom: 14px; }
+.hero p { max-width: 600px; margin: 0 auto 20px; color: #555; }
+.botao-cta { background: #2f6b4f; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; display: inline-block; }
+.diferenciais { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+@media (max-width: 700px) { .diferenciais { grid-template-columns: 1fr; } }
+.card-diferencial { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); text-align: center; }
+
+/* Páginas de texto */
+.pagina-texto h1 { color: #2f6b4f; margin-bottom: 16px; }
+.pagina-texto h2 { margin: 20px 0 10px; }
+.pagina-texto p { margin-bottom: 12px; line-height: 1.6; }
+.pagina-texto ul { padding-left: 20px; }
+.pagina-texto li { margin-bottom: 6px; }
+
+.grid-servicos { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+.card-servico { background: white; padding: 16px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+.card-servico h3 { color: #2f6b4f; margin-bottom: 6px; }
+
+/* Formulário de contato */
+.form-contato { display: flex; flex-direction: column; gap: 10px; max-width: 450px; margin-top: 16px; }
+.form-contato input, .form-contato textarea { padding: 10px; border: 1px solid #ccc; border-radius: 6px; }
+.form-contato textarea { min-height: 100px; }
+.form-contato button { background: #2f6b4f; color: white; border: none; padding: 10px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.status-sucesso { color: #16a34a; margin-top: 10px; }
+.status-erro { color: #b91c1c; margin-top: 10px; }
+
+/* Login admin */
+.login-container { display: flex; justify-content: center; align-items: center; min-height: 70vh; }
+.login-form { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); width: 320px; }
+.login-form h2 { color: #2f6b4f; margin-bottom: 6px; font-size: 18px; }
+.login-dica { font-size: 12px; color: #888; margin-bottom: 16px; }
+.login-form input { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 6px; }
+.login-form button { width: 100%; padding: 10px; background: #2f6b4f; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; }
+
+/* Painel admin geral */
+.admin-page h2 { color: #2f6b4f; margin-bottom: 16px; }
+.form-admin { background: white; padding: 16px; border-radius: 10px; display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; max-width: 500px; }
+.form-admin input, .form-admin textarea { padding: 8px; border: 1px solid #ccc; border-radius: 6px; }
+.form-botoes { display: flex; gap: 8px; }
+.form-admin button, .form-medicacao button { background: #2f6b4f; color: white; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; }
+.btn-cancelar { background: #999 !important; }
+
+.card-residente { background: white; border-radius: 10px; margin-bottom: 10px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+.cabecalho-residente { padding: 14px; cursor: pointer; display: flex; justify-content: space-between; }
+.detalhes-residente { padding: 0 14px 14px; border-top: 1px solid #eee; }
+.detalhes-residente h4 { margin: 12px 0 6px; }
+.detalhes-residente ul { list-style: none; margin-bottom: 10px; }
+.detalhes-residente li { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #f0f0f0; font-size: 14px; }
+.form-medicacao { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.form-medicacao input { flex: 1; min-width: 100px; padding: 6px; border: 1px solid #ccc; border-radius: 4px; }
+.acoes-residente { display: flex; gap: 8px; }
+.btn-excluir, .btn-remover { background: #b91c1c !important; }
+.btn-remover { padding: 2px 8px; font-size: 11px; }
+
+.card-atividade, .card-mensagem { background: white; padding: 14px; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+.card-atividade { display: flex; justify-content: space-between; align-items: center; }
+.card-mensagem.nao-lida { border-left: 4px solid #2f6b4f; }
+.cabecalho-mensagem { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.cabecalho-mensagem button { background: #2f6b4f; color: white; border: none; padding: 4px 10px; border-radius: 6px; font-size: 12px; cursor: pointer; }
