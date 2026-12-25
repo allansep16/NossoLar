@@ -1,5 +1,7 @@
 # Nosso Lar — Site + Sistema de Gestão para Casa de Repouso
 
+![Tela do projeto](screenshot.png)
+
 Projeto de extensão universitária desenvolvido para apoiar uma casa de repouso sem
 recursos para ter presença digital própria.
 
