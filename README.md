@@ -33,12 +33,12 @@ Execute `backend/database.sql` inteiro no MySQL Workbench.
 4. Acesse o link (geralmente http://localhost:3000)
 
 ## Login do painel admin
-- Usuário: `admin`
-- Senha: `admin123`
-- Acesse pelo link "Acesso restrito" no rodapé do menu, ou vá direto em `/admin/login`
+Acesse pelo link "Acesso restrito" no rodapé do menu, ou vá direto em `/admin/login`,
+usando as credenciais configuradas no seu ambiente local.
 
-**Importante:** antes de publicar online de verdade, troque a senha padrão gerando um
-novo hash bcrypt e atualizando `ADMIN_PASSWORD_HASH` no `.env`.
+**Importante:** não publique credenciais no repositório. Antes de publicar online,
+defina uma senha forte gerando um novo hash bcrypt e atualizando
+`ADMIN_PASSWORD_HASH` no `.env`.
 
 ## Rotas do site
 - `/` — início
